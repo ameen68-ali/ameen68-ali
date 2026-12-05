@@ -1,16 +1,16 @@
 ### Hi, I'm Ameen 👋
 
-**AI researcher and university lecturer** — MSc in Computer Technology, working on deep learning for
+**AI researcher and university lecturer** - MSc in Computer Technology, working on deep learning for
 medical image segmentation. I teach AI, computer vision, and mobile development, and I build the
 software I wish my students and I had: Android apps, Flutter clients, and the backends behind them.
 
-My rule is simple — if I teach it, I ship it.
+My rule is simple - if I teach it, I ship it.
 
 ---
 
 ## 🔬 Research
 
-**MSc thesis — early detection of dental caries from X-ray images.**
+**MSc thesis - early detection of dental caries from X-ray images.**
 A Swin U-Net with multi-scale skip connections for accurate segmentation of carious lesions,
 compared against U-Net and Transformer-based baselines. The up-scale multi-skip connection
 improves feature fusion across lesion scales, which matters because early caries appear as small,
@@ -31,7 +31,7 @@ Python, machine learning, and deep learning.
 ## 🚀 Selected work
 
 The first two are public and installable today. The other two live in **private repositories** under
-active development — I am glad to walk through the architecture or grant access on request.
+active development - I am glad to walk through the architecture or grant access on request.
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ kernel, no connection needed. Built so students can run a lab exercise on the de
 <tr>
 <td width="50%" valign="top">
 
-### APLA AI — Academic Planning & Lecturing Assistant
+### APLA AI - Academic Planning & Lecturing Assistant
 
 Platform for university lecturers and academic administrators: syllabus extraction, CLO/PLO mapping
 with bilingual Bloom taxonomy, assessment blueprints and question banks, ABET/NCAAA compliance
@@ -80,7 +80,7 @@ dead-letter queues, and QTI/GIFT/Moodle exports.
 </td>
 <td width="50%" valign="top">
 
-### iMeet — self-hosted teaching & meeting platform
+### iMeet - self-hosted teaching & meeting platform
 
 Institution-owned live classroom platform: SFU audio/video/screen share, breakouts, polls, Q&A,
 shared boards, quizzes, gradebook and certificates — deployed on your own Linux server with no cloud
