@@ -1,7 +1,7 @@
 ### Hi, I'm Ameen 👋
 
 **AI researcher and university lecturer** - MSc in Computer Technology, working on deep learning for
-medical image segmentation. I teach AI, computer vision, and mobile development, and I build the
+Computer Visio. I teach AI, computer vision, and mobile development, and I build the
 software I wish my students and I had: Android apps, Flutter clients, and the backends behind them.
 
 My rule is simple - if I teach it, I ship it.
