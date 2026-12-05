@@ -24,7 +24,7 @@ vision transformers and attention mechanisms · explainable AI and model interpr
 ## 🎓 Teaching
 
 **University Lecturer - AI and IT departments** · Jul 2025 – present
-Artificial Intelligence · Deep Learning · Machine Learning · Statistical Nodeling · Image Processing and Computer Vision · Mobile Application Development ·
+Artificial Intelligence · Deep Learning · Machine Learning · Statistical Modeling · Image Processing and Computer Vision · Mobile Application Development ·
 Expert Systems · Programming Logic and Design. Supervising student projects and mentoring in
 Python, machine learning, and deep learning.
 
