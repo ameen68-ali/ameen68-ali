@@ -8,6 +8,8 @@ everything I ship, not a translation added at the end.
 
 ## 🚀 Selected work
 
+The first two are public and installable today. The other two live in **private repositories** under active development — I am glad to walk through the architecture or grant access on request.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -40,7 +42,7 @@ no server, no remote kernel, no connection needed.
 <tr>
 <td width="50%" valign="top">
 
-### APLA AI - Academic Planning & Lecturing Assistant
+### APLA AI — Academic Planning & Lecturing Assistant
 
 Enterprise platform for university lecturers and academic administrators: syllabus
 extraction, CLO/PLO mapping with bilingual Bloom taxonomy, assessment blueprints and
@@ -57,7 +59,7 @@ and dead-letter queues, and QTI/GIFT/Moodle exports.
 </td>
 <td width="50%" valign="top">
 
-### iMeet - self-hosted teaching & meeting platform
+### iMeet — self-hosted teaching & meeting platform
 
 Institution-owned live classroom platform: SFU audio/video/screen share, breakouts, polls,
 Q&A, shared boards, quizzes, gradebook and certificates — deployed on your own Linux server
