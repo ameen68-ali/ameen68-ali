@@ -94,19 +94,25 @@ codebase with native LiveKit media.
 
 </td>
 </tr>
-</table>
+<tr>
+<td colspan="2" valign="top">
 
-### Also shipped
+### [Accora](https://github.com/ameen68-ali/accora_acc_app) — Arabic-first ERP & accounting suite
 
-**Accora — Arabic-first ERP & accounting suite** · *commercial, source private*
+Commercial product, source private. Double-entry bookkeeping, multi-warehouse inventory, barcode and
+scale-barcode scanning, full purchasing and sales cycles, and a custom report designer with a
+built-in formula engine — shipped in Arabic with RTL layouts throughout.
 
-Double-entry bookkeeping, multi-warehouse inventory, barcode and scale scanning, full purchasing and
-sales cycles, and a custom report designer with a built-in formula engine. Flutter across Android,
-iOS, Windows, Linux, macOS and web, with three interchangeable data backends — SQLite (offline
-first), Supabase/PostgreSQL, and Microsoft SQL Server — switchable at runtime without data loss,
-plus a self-hosted Fastify licensing service with activation administration.
+Flutter across Android, iOS, Windows, Linux, macOS and web, with three interchangeable data
+backends — SQLite (offline first), Supabase/PostgreSQL, and Microsoft SQL Server — switchable at
+runtime without data loss, plus a self-hosted Fastify licensing service with activation
+administration.
 
 `Flutter` `Dart` `SQLite` `Supabase` `SQL Server` `Fastify` `PostgreSQL` `RTL`
+
+</td>
+</tr>
+</table>
 
 ---
 
